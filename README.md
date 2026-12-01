@@ -110,7 +110,7 @@ source /synopsys/start.sh
 STEP 3 – Compile Using VCS
 vcs mux_demux.v mux_demux_tb.v -full64
 If compilation is successful, VCS generates the simulation executable:
-simv
+simv 
 
 STEP 4 – Run Simulation
 ./simv
